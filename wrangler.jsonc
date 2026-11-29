@@ -1,5 +1,5 @@
 {
-  "name":tw-v21-live
+  "name": "tw-v21-live",
   "main": "worker.js",
   "compatibility_date": "2026-01-01"
 }
